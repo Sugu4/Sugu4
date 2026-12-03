@@ -1,7 +1,7 @@
 ## Hallo, ich bin Süleyman Gümüs
 
-**Fullstack Developer & DevOps Enthusiast**  
-**Lean Six Sigma Green Belt | Kaizen-Spezialist**  
+**Fullstack Developer & DevOps**  
+**Lean Six Sigma Green Belt | Kaizen**  
 *Lösungen für nachhaltige Prozess- & Softwareoptimierung*
 
 ---
