@@ -1,8 +1,10 @@
 ## Hallo, ich bin Süleyman Gümüs
 
-**Fullstack Developer & DevOps**  
-**Lean Six Sigma Green Belt | Kaizen**  
-*Lösungen für nachhaltige Prozess- & Softwareoptimierung*
+Fachinformatiker für Anwendungsentwicklung | Junior Software Developer
+
+Java • Python • JavaScript • SQL • REST-APIs • KI-gestützte Softwareentwicklung
+
+Ich beschäftige mich mit der Entwicklung praxisorientierter Softwarelösungen, Webanwendungen und datenbankgestützter Systeme. Mein Anspruch ist es, technische Probleme strukturiert zu analysieren und durch durchdachte Softwarelösungen zu verbessern.
 
 ---
 
@@ -12,26 +14,75 @@
 
 ### Über mich
 
-Als lösungsorientierter Entwickler verbinde ich meine Leidenschaft für das Software-Engineering mit fundierter Erfahrung im Lean Management.  
-Mein Fokus liegt auf, Fullstack-Lösungen, die Prozesse durch Automatisierung und intelligente Tools effektiver und effizienter zu gestalten.
-Ich schreibe nicht nur Code, sondern entwickle digitale Wertschöpfungsketten.
+Aktuell absolviere ich eine Umschulung zum Fachinformatiker für Anwendungsentwicklung an der AFP Akademie für Personalweiterentwicklung in Köln (seit Januar 2025).
 
-Ich bin:
+Vor meinem Wechsel in die Softwareentwicklung war ich mehrere Jahre im Lean Management und in der Prozessoptimierung tätig. Als Lean- und Kaizen-Koordinator konnte ich umfangreiche Erfahrungen in der Analyse, Optimierung und nachhaltigen Gestaltung betrieblicher Prozesse sammeln.
 
-- Teamorientiert und Feedback-stark: Ich schätze den Austausch und kontinuierliches Wachstum.  
-- Prozess-Mindset: Dank meines Hintergrunds in Lean und KVP erkenne ich Verschwendung und löse sie durch moderne DevOps-Prinzipien.  
-- Technikaffin: Ich setze auf moderne Stacks wie FastAPI, Docker und Cloud-Infrastrukturen, um skalierbare Lösungen zu schaffen.
+Diese Erfahrungen verbinde ich heute mit meinen Kenntnissen in der Softwareentwicklung.
+
+#### Was mich auszeichnet:
+
+• Analytisches Denken: Probleme systematisch untersuchen und geeignete Lösungswege entwickeln.
+• Prozessverständnis: Erfahrung mit Lean Management, Six Sigma, REFA und kontinuierlicher Verbesserung.
+• Praxisorientierung: Eigene Anwendungen entwickeln und technische Konzepte praktisch umsetzen.
+• Lernbereitschaft: Technische Kenntnisse kontinuierlich erweitern und neue Technologien ausprobieren.
+• Teamorientierung: Offen für Feedback, Zusammenarbeit und gemeinsame Problemlösungen.
 
 ---
 
 ### Mein Tech-Stack und Hintergrund
-*Aktuell absolviere ich eine Umschulung zum Fachinformatiker für Anwendungsentwicklung (Start: Januar 2025)* 
+#### Programmiersprachen & Webentwicklung
 
-- Fullstack: Java, Python (FastAPI), REST-APIs, Node.js & React (in Vertiefung)
-- Frontend: HTML5, CSS3, JavaScript (ES6+)
-- Datenbanken: SQL (PostgreSQL, SQLite), NoSQL (MongoDB, Elasticsearch).
-- DevOps & Infrastruktur: Docker, Cloud-Grundlagen, Git/GitHub, CI/CD-Ansätze
-- Methodik: Lean Management, Six Sigma, REFA und KVP (Kaizen).
+• Java – Grundlagen der objektorientierten Programmierung
+• Python – Grundlagen, Datenverarbeitung und FastAPI
+• JavaScript – Grundlagen und Webanwendungen
+• HTML5 & CSS3
+
+#### Backend & Schnittstellen
+
+• REST-APIs
+• FastAPI
+• Grundlagen der Backend-Entwicklung
+
+#### Datenbanken
+
+• SQL
+• PostgreSQL
+• SQLite
+• MariaDB
+• Grundlagen relationaler Datenmodellierung
+
+#### Entwicklungswerkzeuge & Infrastruktur
+
+• Git & GitHub
+• Visual Studio Code
+• Linux – Grundlagen
+• Docker – erste Erfahrungen
+
+### KI-gestützte Softwareentwicklung
+
+Ich nutze moderne KI-Werkzeuge als Unterstützung im Entwicklungsprozess. Sie helfen mir bei der Konzeption, Programmierung, Analyse und Optimierung eigener Softwareprojekte.
+
+#### Meine Einsatzbereiche:
+
+• Unterstützung bei Codeentwicklung und Codeverständnis
+• Debugging und Analyse technischer Fehler
+• Entwicklung und Strukturierung von Softwarelösungen
+• Technische Recherche und Informationsbeschaffung
+• Unterstützung bei Dokumentation und Prototyping
+• Kritische Prüfung und Validierung KI-generierter Ergebnisse
+
+Werkzeuge: Claude, ChatGPT und weitere KI-gestützte Recherche- und Entwicklungswerkzeuge.
+
+Mein Ansatz: KI sinnvoll einsetzen, Ergebnisse kritisch überprüfen und die technischen Zusammenhänge selbst verstehen.
+
+### Methodische Kompetenzen
+
+• Lean Management
+• Six Sigma Green Belt
+• REFA
+• Kaizen / KVP
+• Prozessanalyse und kontinuierliche Verbesserung
 
 ---
 
@@ -64,23 +115,22 @@ Ich bin:
 
 ---
 
-### Meine SMART-Ziele
+### Meine Motivation
 
-1. Full-Stack-Expertise (React & Node.js)
-   - Ziel, ist die Erweiterung meiner Frontend- und Backend-Kompetenzen durch moderne Frameworks.
-   - Messbarkeit: Migration des FI-Simulators auf React und Aufbau eines neuen Backends mit Node.js.
+Mich begeistert die Möglichkeit, mit Technologie eigene Ideen in funktionierende Lösungen zu verwandeln.
 
-2. DevOps & Containerisierung (Docker)
-   - Ziel ist es, alle aktiven Backend-Projekte professionell in Docker-Container zu verpacken.
-   - Messbarkeit: Bereitstellung von Docker-Compose-Dateien für ein One-Click-Setup in mind. 3 Repos.
+Ich entwickle gerne Software, experimentiere mit neuen Technologien und beschäftige mich mit den Möglichkeiten künstlicher Intelligenz.
 
-3. Solution-Oriented Web Development
-   - ZIel: Entwicklung mehrerer Web-Apps, die reale Bedürfnisse im Alltag oder Beruf erfüllen (z. B. spezialisierte Hilfstools).
-   - Messbarkeit: Veröffentlichung von zwei neuen funktionalen Web-Tools, die spezifische Prozessschritte automatisieren oder vereinfachen.
+Dabei geht es mir nicht nur darum, Code zu schreiben, sondern Lösungen zu schaffen, die Menschen und Unternehmen im Alltag wirklich weiterhelfen.
 
-4. Software-Support und Lean-Tools
-   - Ziel: Erstellung spezialisierter Software-Hilfsprogramme, die die Transparenz und Effizienz in Projekten steigern (Lean-Ansatz).
-   - Messbarkeit: Integration von automatisierten Dokumentations- oder Analyse-Features in bestehende Tools.
+#### Was mich antreibt:
+
+• Eigene Ideen entwickeln und in die Realität umsetzen.
+• Mit Software und KI praktische Probleme lösen.
+• Menschen und Unternehmen durch digitale Lösungen unterstützen.
+• Aus Neugier lernen, experimentieren und mich weiterentwickeln.
+
+Für mich ist Softwareentwicklung nicht nur ein Beruf, sondern etwas, das ich gerne mache.
 
 ---
 
@@ -91,5 +141,5 @@ Ich bin:
 
 ---
 
-> „Erfolg ist kein Zufall, sondern das Ergebnis von Analyse, Umsetzung und Leidenschaft.“
+> „Gute Software entsteht durch strukturiertes Denken, kontinuierliches Lernen und konsequente Umsetzung.“
 
