@@ -117,20 +117,20 @@ Mein Ansatz: KI sinnvoll einsetzen, Ergebnisse kritisch überprüfen und die tec
 
 ### Meine Motivation
 
-Mich begeistert die Möglichkeit, mit Technologie eigene Ideen in funktionierende Lösungen zu verwandeln.
+Mich begeistert die Möglichkeit, mit Technologie eigene Ideen in funktionierende Lösungen zu verwandeln.  
 
-Ich entwickle gerne Software, experimentiere mit neuen Technologien und beschäftige mich mit den Möglichkeiten künstlicher Intelligenz.
+Ich entwickle gerne Software, experimentiere mit neuen Technologien und beschäftige mich mit den Möglichkeiten künstlicher Intelligenz.  
 
-Dabei geht es mir nicht nur darum, Code zu schreiben, sondern Lösungen zu schaffen, die Menschen und Unternehmen im Alltag wirklich weiterhelfen.
+Dabei geht es mir nicht nur darum, Code zu schreiben, sondern Lösungen zu schaffen, die Menschen und Unternehmen im Alltag wirklich weiterhelfen.  
 
 #### Was mich antreibt:
 
-• Eigene Ideen entwickeln und in die Realität umsetzen.
-• Mit Software und KI praktische Probleme lösen.
-• Menschen und Unternehmen durch digitale Lösungen unterstützen.
-• Aus Neugier lernen, experimentieren und mich weiterentwickeln.
+• Eigene Ideen entwickeln und in die Realität umsetzen.  
+• Mit Software und KI praktische Probleme lösen.  
+• Menschen und Unternehmen durch digitale Lösungen unterstützen.  
+• Aus Neugier lernen, experimentieren und mich weiterentwickeln.  
 
-Für mich ist Softwareentwicklung nicht nur ein Beruf, sondern etwas, das ich gerne mache.
+Für mich ist Softwareentwicklung nicht nur ein Beruf, sondern etwas, das ich gerne mache.  
 
 ---
 
