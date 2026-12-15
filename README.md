@@ -40,49 +40,49 @@ Diese Erfahrungen verbinde ich heute mit meinen Kenntnissen in der Softwareentwi
 
 #### Backend & Schnittstellen
 
-• REST-APIs
-• FastAPI
-• Grundlagen der Backend-Entwicklung
+• REST-APIs  
+• FastAPI  
+• Grundlagen der Backend-Entwicklung  
 
 #### Datenbanken
 
-• SQL
-• PostgreSQL
-• SQLite
-• MariaDB
-• Grundlagen relationaler Datenmodellierung
+• SQL  
+• PostgreSQL  
+• SQLite  
+• MariaDB  
+• Grundlagen relationaler Datenmodellierung  
 
 #### Entwicklungswerkzeuge & Infrastruktur
 
-• Git & GitHub
-• Visual Studio Code
-• Linux – Grundlagen
-• Docker – erste Erfahrungen
+• Git & GitHub  
+• Visual Studio Code  
+• Linux – Grundlagen  
+• Docker – erste Erfahrungen  
 
 ### KI-gestützte Softwareentwicklung
 
-Ich nutze moderne KI-Werkzeuge als Unterstützung im Entwicklungsprozess. Sie helfen mir bei der Konzeption, Programmierung, Analyse und Optimierung eigener Softwareprojekte.
+Ich nutze moderne KI-Werkzeuge als Unterstützung im Entwicklungsprozess. Sie helfen mir bei der Konzeption, Programmierung, Analyse und Optimierung eigener Softwareprojekte.  
 
 #### Meine Einsatzbereiche:
 
-• Unterstützung bei Codeentwicklung und Codeverständnis
-• Debugging und Analyse technischer Fehler
-• Entwicklung und Strukturierung von Softwarelösungen
-• Technische Recherche und Informationsbeschaffung
-• Unterstützung bei Dokumentation und Prototyping
-• Kritische Prüfung und Validierung KI-generierter Ergebnisse
+• Unterstützung bei Codeentwicklung und Codeverständnis  
+• Debugging und Analyse technischer Fehler  
+• Entwicklung und Strukturierung von Softwarelösungen  
+• Technische Recherche und Informationsbeschaffung  
+• Unterstützung bei Dokumentation und Prototyping  
+• Kritische Prüfung und Validierung KI-generierter Ergebnisse  
 
-Werkzeuge: Claude, ChatGPT und weitere KI-gestützte Recherche- und Entwicklungswerkzeuge.
+Werkzeuge: Claude, ChatGPT und weitere KI-gestützte Recherche- und Entwicklungswerkzeuge.  
 
-Mein Ansatz: KI sinnvoll einsetzen, Ergebnisse kritisch überprüfen und die technischen Zusammenhänge selbst verstehen.
+Mein Ansatz: KI sinnvoll einsetzen, Ergebnisse kritisch überprüfen und die technischen Zusammenhänge selbst verstehen.  
 
 ### Methodische Kompetenzen
 
-• Lean Management
-• Six Sigma Green Belt
-• REFA
-• Kaizen / KVP
-• Prozessanalyse und kontinuierliche Verbesserung
+• Lean Management  
+• Six Sigma Green Belt  
+• REFA  
+• Kaizen / KVP  
+• Prozessanalyse und kontinuierliche Verbesserung  
 
 ---
 
