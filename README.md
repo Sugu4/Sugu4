@@ -1,10 +1,10 @@
 ## Hallo, ich bin Süleyman Gümüs
 
-Fachinformatiker für Anwendungsentwicklung | Junior Software Developer
+Fachinformatiker für Anwendungsentwicklung | Junior Software Developer  
 
-Java • Python • JavaScript • SQL • REST-APIs • KI-gestützte Softwareentwicklung
+Java • Python • JavaScript • SQL • REST-APIs • KI-gestützte Softwareentwicklung  
 
-Ich beschäftige mich mit der Entwicklung praxisorientierter Softwarelösungen, Webanwendungen und datenbankgestützter Systeme. Mein Anspruch ist es, technische Probleme strukturiert zu analysieren und durch durchdachte Softwarelösungen zu verbessern.
+Ich beschäftige mich mit der Entwicklung praxisorientierter Softwarelösungen, Webanwendungen und datenbankgestützter Systeme. Mein Anspruch ist es, technische Probleme strukturiert zu analysieren und durchdachte Softwarelösungen zu verbessern.
 
 ---
 
