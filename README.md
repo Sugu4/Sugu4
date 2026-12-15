@@ -22,21 +22,21 @@ Diese Erfahrungen verbinde ich heute mit meinen Kenntnissen in der Softwareentwi
 
 #### Was mich auszeichnet:
 
-• Analytisches Denken: Probleme systematisch untersuchen und geeignete Lösungswege entwickeln.
-• Prozessverständnis: Erfahrung mit Lean Management, Six Sigma, REFA und kontinuierlicher Verbesserung.
-• Praxisorientierung: Eigene Anwendungen entwickeln und technische Konzepte praktisch umsetzen.
-• Lernbereitschaft: Technische Kenntnisse kontinuierlich erweitern und neue Technologien ausprobieren.
-• Teamorientierung: Offen für Feedback, Zusammenarbeit und gemeinsame Problemlösungen.
+• Analytisches Denken: Probleme systematisch untersuchen und geeignete Lösungswege entwickeln.  
+• Prozessverständnis: Erfahrung mit Lean Management, Six Sigma, REFA und kontinuierlicher Verbesserung.  
+• Praxisorientierung: Eigene Anwendungen entwickeln und technische Konzepte praktisch umsetzen.  
+• Lernbereitschaft: Technische Kenntnisse kontinuierlich erweitern und neue Technologien ausprobieren.  
+• Teamorientierung: Offen für Feedback, Zusammenarbeit und gemeinsame Problemlösungen.  
 
 ---
 
 ### Mein Tech-Stack und Hintergrund
 #### Programmiersprachen & Webentwicklung
 
-• Java – Grundlagen der objektorientierten Programmierung
-• Python – Grundlagen, Datenverarbeitung und FastAPI
-• JavaScript – Grundlagen und Webanwendungen
-• HTML5 & CSS3
+• Java – Grundlagen der objektorientierten Programmierung  
+• Python – Grundlagen, Datenverarbeitung und FastAPI  
+• JavaScript – Grundlagen und Webanwendungen  
+• HTML5 & CSS3  
 
 #### Backend & Schnittstellen
 
