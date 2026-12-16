@@ -99,10 +99,6 @@ Mein Ansatz: KI sinnvoll einsetzen, Ergebnisse kritisch überprüfen und die tec
 - Webbasierte Plattform für Fachinformatiker zur interaktiven Prüfungssimulation.
 - Tech: HTML, CSS, JavaScript (Vanilla).
 
-[Trading Bots (Fobix & Foborix)](https://github.com/Sugu4/Fobaix) • Automated Finance
-- Entwicklung von Algorithmen zur Marktanalyse und automatisierten Entscheidungsfindung.
-- Tech: Python, Datenanalyse, Algorithmen.
-
 #### ◆ Lean & Process Optimization
 [All in One Project](https://sugu4.github.io/GuemuesPortfolio/#projects) • Interdisziplinäre Optimierung
 - Layoutplanung, Ergonomie und REFA-Analysen zur Effizienzsteigerung in der Montage.
