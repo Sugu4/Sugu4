@@ -86,7 +86,7 @@ Mein Ansatz: KI sinnvoll einsetzen, Ergebnisse kritisch überprüfen und die tec
 
 ---
 
-### Top Projekte & Portfolio
+### Top Projekte
 
 [![WebM24](https://img.shields.io/badge/Live.Projekte-ansehen→-darkviolet?style=for-the-badge)](https://www.instagram.com/webmiete24/)  
 
